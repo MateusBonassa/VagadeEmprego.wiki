@@ -4,7 +4,7 @@ Projeto para visualização e cadastro de vagas
 
 Pagina inicial 
 
-![](https://ibb.co/djVpQNq)
+https://ibb.co/djVpQNq
 
 Visualização de Vagas
 https://ibb.co/FbhrqRZ
